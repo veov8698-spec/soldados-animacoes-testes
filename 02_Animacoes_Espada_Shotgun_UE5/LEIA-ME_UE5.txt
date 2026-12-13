@@ -1,0 +1,27 @@
+GUN AND SWORD - ANIMACOES EXTRAIDAS
+===================================
+
+Quantidade: 992 animacoes
+Formato: ActorX PSA (.psa)
+Validacao: 992 arquivos validos; 0 arquivos invalidos
+Tamanho total dos PSAs: 569.393.216 bytes (aproximadamente 543 MiB)
+Versao configurada: Unreal Engine 5.0
+
+A estrutura de pastas original das animacoes foi preservada em:
+Gun_and_Sword\Content\Gun_and_Sword\Animations\Sequence
+
+Foram usados os componentes CUE4Parse/CUE4Parse-Conversion ja incluidos
+no FModel 4.4.4.0 instalado neste computador. O mapeamento CitySample.usmap,
+ja presente no FModel, foi necessario para ler as propriedades nao versionadas.
+
+Os arquivos originais do jogo/demo nao foram modificados.
+
+ARQUIVOS DE CONFERENCIA
+- animacoes_encontradas.txt: lista dos assets de animacao encontrados.
+- relatorio_exportacao.json: resultado individual de cada exportacao.
+- validacao_psa.json: validacao da estrutura, ossos e chaves de cada PSA.
+
+IMPORTACAO
+PSA contem dados de animacao, nao o modelo/visual do personagem. Para importar
+ou visualizar, utilize um esqueleto compativel com o esqueleto original do pacote.
+As pastas 01_RM e 02_IP diferenciam variantes Root Motion e In Place, respectivamente.
